@@ -1,0 +1,17 @@
+{
+  "name": "text-demo",
+  "background": [28, 30, 36],
+  "nodes": [
+    { "kind": "label", "name": "Title", "x": 0, "y": 340, "text": "Text demo · made from one spec", "fontSize": 20, "color": [255, 255, 255], "ax": 0.5, "alignH": 1 },
+    { "kind": "label", "name": "Plain", "x": -620, "y": 290, "text": "Hello مرحبا 世界" },
+    { "kind": "label", "name": "Bold", "x": -620, "y": 250, "text": "bold italic underline", "bold": true, "italic": true, "underline": true },
+    { "kind": "label", "name": "Outline", "x": -620, "y": 210, "text": "outline and shadow", "outline": { "color": [255, 140, 0], "width": 2 }, "shadow": { "color": [255, 80, 80], "offset": [3, -3], "blur": 4 } },
+    { "kind": "box", "name": "Panel", "x": -620, "y": 170, "w": 360, "h": 96, "color": [52, 56, 66] },
+    { "kind": "label", "name": "Wrapped", "x": -612, "y": 162, "text": "A long text that has to wrap inside a box of a fixed width, to see where the engine breaks its lines.", "fontSize": 18, "lineHeight": 24, "w": 344, "h": 120, "overflow": 3 },
+    { "kind": "label", "name": "Char", "x": -200, "y": 290, "text": "CacheMode.CHAR", "cacheMode": 2 },
+    { "kind": "label", "name": "Bitmap", "x": -200, "y": 250, "text": "CacheMode.BITMAP", "cacheMode": 1 },
+    { "kind": "rich", "name": "Rich", "x": 150, "y": 290, "text": "<color=#ff8a8a>red</color> <b>bold</b> <i>italic</i> plain" },
+    { "kind": "editbox", "name": "Edit", "x": 150, "y": 230, "w": 284, "h": 32, "text": "edit me", "placeholder": "type here" },
+    { "kind": "label", "name": "Right", "x": 620, "y": 190, "text": "right aligned", "ax": 1, "alignH": 2 }
+  ]
+}

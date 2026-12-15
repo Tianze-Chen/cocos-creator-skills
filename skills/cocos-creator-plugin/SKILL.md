@@ -20,6 +20,7 @@ description: Use when scaffolding, extending, or debugging a Cocos Creator (3.8.
 | **资源数据格式**：手写/解析 `.anim`/`.prefab`/`.scene`（`__id__` 容器、内联规则）、AnimationClip JSON、Spine `skeleton.json` + `.atlas`（双版本格式、vendored spine-cpp 4.3 逐字段规则）、`.plist` 两代键名、SpriteFrame trim/offset、`library/*.json` 里的产物形状 | **cocos-asset-formats** skill |
 | **微信小游戏多线程 Worker**：`wx.createWorker`、worker 分包、V2 灰度（OffscreenCanvas / SharedArrayBuffer / worker 内 wx API / 多 worker）、「把解码搬进 worker」行不行 | **wechat-minigame-worker** skill |
 | **不开编辑器写场景**：手写 `.scene`/`.meta`、压缩 uuid `__type__`、静态 UI 序列化进场景、`cc.ClickEvent` 点击绑定、运行时建节点/UI | **cocos-creator-scene-authoring** skill |
+| **用 AI 做 demo、验证渲染效果**：一页标签 / 富文本 / 输入框怎么建（预览页里运行时建、从模板场景生成 `.scene`）、预览页怎么驾驭、怎么读引擎的布局数据和挂钩画布取证、怎么跟网页基准比 | **cocos-ai-demo-dev** skill |
 
 判断口诀沿用 §0 那条分界线：「插件怎么写」看编辑器版本、在本 skill；「资源长什么样 / 能不能播」是引擎侧格式问题、在上表第一个 skill。
 
